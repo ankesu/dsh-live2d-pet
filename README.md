@@ -30,16 +30,16 @@
 
 ## 安装
 
-### A. npm（推荐 · 必须带精确版本 1.2.0）
+### A. npm（推荐 · 必须带精确版本 1.2.1）
 
-> **为什么必须写版本号**：pnpm 11 默认启用 `minimumReleaseAge`（按分钟计），会把刚发布不久的版本当作「太新」过滤掉。按包名裸装会**静默装成旧版 0.1.2**，不报错。写成 `@1.2.0` 即可，pnpm 还会自动把它记进 profile 的 `minimumReleaseAgeExclude`。
+> **为什么必须写版本号**：pnpm 11 默认启用 `minimumReleaseAge`（按分钟计），会把刚发布不久的版本当作「太新」过滤掉。按包名裸装会**静默装成旧版 0.1.2**，不报错。写成 `@1.2.1` 即可，pnpm 还会自动把它记进 profile 的 `minimumReleaseAgeExclude`。
 
 ```bash
 # 在 DSH 里装（profile 换成你自己的）
-dsh plugin --profile web add dsh-live2d-pet@1.2.0
+dsh plugin --profile web add dsh-live2d-pet@1.2.1
 
 # 直接用 pnpm（在 profile 目录里）
-pnpm add dsh-live2d-pet@1.2.0
+pnpm add dsh-live2d-pet@1.2.1
 ```
 
 如果希望以后**按包名**也能自动拿到最新版，在 profile 的 `pnpm-workspace.yaml` 里加一行：
