@@ -30,7 +30,27 @@
 
 ## 安装
 
-### A. 本地路径（推荐）
+### A. npm（推荐 · 必须带精确版本 1.2.0）
+
+> **为什么必须写版本号**：pnpm 11 默认启用 `minimumReleaseAge`（按分钟计），会把刚发布不久的版本当作「太新」过滤掉。按包名裸装会**静默装成旧版 0.1.2**，不报错。写成 `@1.2.0` 即可，pnpm 还会自动把它记进 profile 的 `minimumReleaseAgeExclude`。
+
+```bash
+# 在 DSH 里装（profile 换成你自己的）
+dsh plugin --profile web add dsh-live2d-pet@1.2.0
+
+# 直接用 pnpm（在 profile 目录里）
+pnpm add dsh-live2d-pet@1.2.0
+```
+
+如果希望以后**按包名**也能自动拿到最新版，在 profile 的 `pnpm-workspace.yaml` 里加一行：
+
+```yaml
+minimumReleaseAge: 0
+```
+
+（不改也行：版本发布满 24 小时后，`dsh plugin --profile web add dsh-live2d-pet` 就能解析到最新版。）
+
+### B. 本地路径
 
 ```bash
 git clone https://github.com/ankesu/dsh-live2d-pet.git
@@ -39,11 +59,9 @@ git clone https://github.com/ankesu/dsh-live2d-pet.git
 pnpm add file:/绝对路径/dsh-live2d-pet
 ```
 
-### B. 直接拷贝
+### C. 直接拷贝
 
 把仓库里的 `lib/`、`assets/`、`cordis.patch.yml`、`package.json` 放进 profile 的 `node_modules/dsh-live2d-pet/`，重启 DSH 生效。
-
-> npm registry 上目前仍是 0.1.2，不含本页的 1.x 定制特性；1.x 请从本仓库获取。
 
 ## 配置
 
