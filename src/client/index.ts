@@ -1,3 +1,7 @@
+// ⚠️ LEGACY SOURCE (0.x)：本文件是上游 0.x 的客户端源码，未包含 1.x 定制特性
+// （移动端兼容、鼠标中键拖鞋击打/音效）。仓库发布的 1.x 版本以预构建的
+// lib/client.js 为准，请勿用本文件重新构建覆盖它。
+
 /**
  * dsh-live2d-pet client half — renders a Live2D model as a floating
  * bottom-right companion. Enable with localStorage.setItem('dsh-live2d-pet','1')

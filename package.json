@@ -1,7 +1,7 @@
 {
   "name": "dsh-live2d-pet",
-  "version": "0.1.2",
-  "description": "Live2D companion for DeepSeek Harness: render a Cubism model (e.g. the official Haru sample) in the web UI with state-driven expressions and mouse tracking. · DSH 桌宠的 Live2D 渲染插件",
+  "version": "1.1.0",
+  "description": "Live2D companion for DeepSeek Harness (1.x: mobile touch support, middle-click slipper hit + SFX). · DSH 桌宠 Live2D 插件（1.x：移动端兼容、鼠标中键拖鞋击打与音效）",
   "type": "module",
   "main": "lib/index.mjs",
   "files": [
@@ -37,7 +37,6 @@
   },
   "scripts": {
     "build": "tsdown",
-    "prepare": "pnpm build",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {

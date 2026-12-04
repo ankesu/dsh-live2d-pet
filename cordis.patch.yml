@@ -6,4 +6,4 @@
         model: haru/haru_greeter_t03.model3.json
         size: 320
         right: 24
-        bottom: 100
+        bottom: 20
